@@ -25,7 +25,36 @@ You have a "price each" column which is multiplied by a "Quantity" column to arr
 
 In this scenario it is generally desirable to display currency values with at least two decimal places (e.g., "$.10" in the case of ten cents — or "£.20" in the case of twenty p)—because $.1 and £.2 just don't look right.
 
-If, however, the price of the item is $105.60 per 1,000 pieces, then the price each is \$.1056, which should be displayed not as \$.11, but as \$0.1056 so that the math actually "adds up."
+If, however, the price of the item is "$105.60 per 1,000 pieces,"  then the price each is "$.1056," which should be displayed not as "$.11" but as "$.1056" so that the math actually "adds up."
 
-And yet, you may not want to bore everyone with a pedantic display of "price each" values of $12.0000, $.2000, etc. So to avoid displaying a sea of zeros unnecessarily, you may set Min. Decimal Places to 2, and select "Suppress Trailing Zeros."
+And yet, you may not want to bore everyone with a pedantic display of "price each" values of "$12.0000," "$.2000," etc. So to avoid displaying a sea of zeros unnecessarily, you may set Min. Decimal Places to 2, and select "Suppress Trailing Zeros."
+
+##### Suppress Leading Zero before Decimal
+
+Select this option if you want to display "0.013" as simply ".013"
+
+##### Suppress decimal point for integer value
+
+In the case where both
+1. Min. Decimal Places is zero, AND
+2. Suppress trailing zeros is selected
+
+then a value such as "12.000" will display as "12." If, instead, you want it displayed as "12" then select this option.
+
+#### The caveat! Zero display.
+
+Note that if the following options are selected:
+1. Trim Leading Zero AND
+2. Min. Decimal Places = 0 AND
+3. Suppress Trailing Zeros AND
+4. Suppress Trailing Decimal
+
+Then "0.000" becomes ".000" which becomes "." which becomes "" — a null display for a zero value.
+
+In order to avoid this situation you must provide a value in "Text to display for zero value."
+
+Note that the value of the field, behind the scenes, remains simply 0 (zero—a mathematical value). You are simply telling the display processor what to show us for that value. So a simple "0" might be all that you require.
+
+Of course, you can supply any string, such as "0.00," et al., as the formatting rules do not apply to this string. 
+
 
