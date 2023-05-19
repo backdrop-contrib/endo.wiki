@@ -1,7 +1,7 @@
 Though the formatting options are pretty self explanatory, here is a more in-depth description of each:
 
 ##### Use parentheses for negative values:
-Sometimes, (particularly in the field of accounting) it is desirable to present negative values in parentheses, rather than indicating negativity with the sign (-) itself. Selecting this option will render, e.g., "-32.54" as (32.54).
+Sometimes, (particularly in the field of accounting) it is desirable to present negative values in parentheses, rather than indicating negativity with the sign (-) itself. Selecting this option will render, e.g., "-32.54" as "(32.54)".
 
 ##### Text to display for Zero Value:
 Sometimes you might want your zero values to stand out as distinct exceptions in their field. For instance, you may want to specify "-0-" or "[zero]".
