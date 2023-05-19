@@ -1,3 +1,4 @@
+### Formatting Options
 Though the formatting options are pretty self explanatory, here is a more in-depth description of each:
 
 ##### Use parentheses for negative values:
