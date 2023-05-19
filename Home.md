@@ -14,7 +14,7 @@ These are quite self-explanatory, and they work the same as always (without this
 ##### Max. Decimal Places
 This is the maximum number of decimal places to be displayed. Note that this is essentially the same selector as the one labelled "Scale" in the default formatter prior to installing this module. The reason we do not call this "Scale" is two-fold:
 1. The use of the term "scale", though conventional in programming circles, is actually mathematically inappropriate. "Precision" would be a more appropriate descriptor.
-2. The term "Scale" is also used in the field definition dialog, and there it is being used to determine the precision at which the value is stored in the database. This is a separate issue to that of determining how to display the value in any given output context.
+2. The term "Scale" is also used in the field definition dialog, and in that context it is being used to determine the precision at which the value is stored in the database. This is a separate issue to that of determining how to display the value in any given output context.
 
 ##### Min. Decimal Places
 This parameter is used only if you also select "Suppress Trailing Zeros" below...
