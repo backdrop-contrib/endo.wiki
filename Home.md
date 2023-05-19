@@ -21,5 +21,9 @@ This parameter is used only if you also select "Suppress Trailing Zeros" below..
 
 #### Suppress Trailing Zeros
 A typical use case:
-You have a "price each" column which is multiplied by a "Quantity" column to arrive at an "extended price." This very common for documents such as invoices, sales orders, etc. 
-In this scenario it is generally desirable to display dollar values with at least two decimal places (e.g., "$.10" in the case of ten cents — or "£.20" in the case of twenty p).
+You have a "price each" column which is multiplied by a "Quantity" column to arrive at an "extended price." This is very common for documents such as invoices, sales orders, etc. 
+In this scenario it is generally desirable to display currency values with at least two decimal places (e.g., "$.10" in the case of ten cents — or "£.20" in the case of twenty p)—because $.1 and £.2 just don't look right.
+If, however, the price of the item is $105.60 per 1,000 pieces, then the price each is $.1056, which should be displayed not as $.11, but as $.1056 so that the math actually "adds up."
+And yet, you may not want to bore everyone with a pedantic display of "price each" values of $12.0000, $.2000, etc.
+So to void displaying a sea of zeros unnecessarily, you may set you Min. Decimal Places to 2, and select "Suppress Trailing Zeros."
+
