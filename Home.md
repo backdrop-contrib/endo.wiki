@@ -30,6 +30,16 @@ If, however, the price of the item is "$105.60 per 1,000 pieces,"  then the pric
 
 And yet, you may not want to bore everyone with a pedantic display of "price each" values of "$12.0000," "$.2000," etc. So to avoid displaying a sea of zeros unnecessarily, you may set Min. Decimal Places to 2, and select "Suppress Trailing Zeros."
 
+With this module you are able to set up your column to display all of the following values, as appropriate, according to the rules you set up:
+
+$1.4300 -> $1.43
+$1.4000 -> $1.40
+$1.0000 -> $1.00
+$0.3723 -> $.3723
+$0.3720 -> $.372
+$0.3700 -> $.37
+$0.3000 -> $.30
+
 #### Suppress Leading Zero before Decimal
 
 Select this option if you want to display "0.013" as simply ".013"
@@ -52,7 +62,7 @@ Note that if the following options are selected:
 
 Then "0.000" becomes ".000" which becomes "." which becomes "" — a null display for a zero value.
 
-In order to avoid this situation you must provide a value in "Text to display for zero value."
+This may, in fact, be the desired behavior, but in order to avoid this situation you must provide a value in "Text to display for zero value."
 
 Note that the value of the field, behind the scenes, remains simply 0 (zero—a mathematical value). You are simply telling the display processor what to show us for that value. So a simple "0" might be all that you require.
 
