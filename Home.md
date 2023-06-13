@@ -68,4 +68,10 @@ Note that the value of the field, behind the scenes, remains simply 0 (zero—a 
 
 Of course, you can supply any string, such as "0.00," et al., as the formatting rules do not apply to this string. 
 
+#### A Note regarding Scale
 
+When defining a number field, you are choosing how the data field is to be stored in the database. This definition also determines how the validation rules work for the input form(s). In the case of a decimal field, one of the options is "scale," which determines how many decimal places will be stored with the value. Then the standard (core) display options offer you the choice of "scale" (number of decimal places) with which to display the field's value. This can be a bit confusing.  
+
+The point of interest here is that the endo module doesn't do any validation of the display settings, so it's possible to select to display 6 decimal places even for a field which is stored with a scale of 2. If you do this, you will always see at least four trailing zeros (unless you select to trim trailing zeros, which would be rather pointless).
+
+I have adopted the practice of defining my decimal fields with a scale of 2 more places than I will ever display them. This way I know that the value will not lose accuracy due to rounding errors. 
