@@ -74,4 +74,4 @@ When defining a number field, you are choosing how the data field is to be store
 
 The point of interest here is that the endo module doesn't do any validation of the display settings, so it's possible to select to display 6 decimal places even for a field which is stored with a scale of 2. If you do this, you will always see at least four trailing zeros (unless you select to trim trailing zeros, which would be rather pointless).
 
-I have adopted the practice of defining my decimal fields with a scale of 2 more places than I will ever display them. This way I know that the value will not lose accuracy due to rounding errors. 
+I have adopted the practice of defining my decimal fields with a scale of at least 2 more places than I will ever display. This way I know that the value will not lose accuracy due to rounding errors. 
