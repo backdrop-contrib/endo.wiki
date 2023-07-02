@@ -9,6 +9,8 @@ Sometimes you might want your zero values to stand out as distinct exceptions in
 
 There is also a case wherein you need to specify something here in order to avoid a blank or null display in the case of zero (see Trim Trailing Decimal Point option below).
 
+Of course, it's conversely possible to ensure a blank display for all zeros, by inputting a 'space' here. 
+
 #### Thousands Marker / Decimal Marker
 These are quite self-explanatory, and they work the same as always (without this module being installed).
 
